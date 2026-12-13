@@ -28,5 +28,5 @@ Proyecto de automatización de pruebas con Python, `pytest`, Selenium WebDriver 
 
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/afghanx32/proyecto-final-automation-testing-salvador-piccolini.git](https://github.com/afghanx32/proyecto-final-automation-testing-salvador-piccolini.git)
-   cd proyecto-final-automation-testing-salvador-piccolini
+git clone https://github.com/afghanx32/proyecto-final-automation-testing-salvador-piccolini
+cd proyecto-final-automation-testing-salvador-piccolini
