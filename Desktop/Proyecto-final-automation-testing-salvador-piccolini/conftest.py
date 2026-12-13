@@ -17,6 +17,18 @@ logger = get_logger("conftest")
 @pytest.fixture
 def driver():
     options = Options()
+    options.browser_version = "158"
+
+    prefs = {
+        "credentials_enable_service": False,
+        "profile.password_manager_enabled": False,
+        "profile.password_manager_leak_detection": False,
+        "safebrowsing.enabled": False,
+    }
+    options.add_experimental_option("prefs", prefs)
+    options.add_argument("--disable-features=PasswordLeakDetection,SafetyCheck,PasswordManagerOnboarding")
+    options.add_argument("--disable-blink-features=AutomationControlled")
+
     if os.getenv("CI") == "true":
         options.add_argument("--headless=new")
         options.add_argument("--no-sandbox")
@@ -32,7 +44,6 @@ def driver():
     yield browser
     logger.info("Cerrando navegador Chrome")
     browser.quit()
-
 
 @pytest.hookimpl(hookwrapper=True)
 def pytest_runtest_makereport(item, call):
