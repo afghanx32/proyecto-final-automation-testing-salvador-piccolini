@@ -1,0 +1,31 @@
+{
+  "valid_user": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expected_title": "Products"
+  },
+  "invalid_users": [
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_error": "Sorry, this user has been locked out."
+    },
+    {
+      "username": "invalid_user",
+      "password": "wrong_password",
+      "expected_error": "Username and password do not match any user in this service"
+    },
+    {
+      "username": "",
+      "password": "secret_sauce",
+      "expected_error": "Username is required"
+    }
+  ],
+  "product_name": "Sauce Labs Backpack",
+  "checkout_info": {
+    "first_name": "Carlos",
+    "last_name": "Brizuela",
+    "postal_code": "1426"
+  },
+  "expected_confirmation": "Thank you for your order!"
+}

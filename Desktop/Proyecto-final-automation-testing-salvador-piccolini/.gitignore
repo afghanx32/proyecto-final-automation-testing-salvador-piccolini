@@ -1,0 +1,30 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Python y Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Reportes y logs generados al correr tests
+reports/
+logs/
+
+# Variables de entorno o secretos locales
+.env
+.env.*
+
+# Editores y sistema operativo (Windows / macOS)
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

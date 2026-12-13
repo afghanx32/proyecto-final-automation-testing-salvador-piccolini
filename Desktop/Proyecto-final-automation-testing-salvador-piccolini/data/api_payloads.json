@@ -1,0 +1,7 @@
+{
+  "new_post": {
+    "title": "Prueba QA Automation",
+    "body": "Creación de publicación con pytest y requests",
+    "userId": 1
+  }
+}
